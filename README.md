@@ -67,6 +67,40 @@ Role-based access control (Admin, Manager, Team Member).
 
 ---
 
+## 📸 Application Screenshots
+
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/01-dashboard.png" width="450"></td>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/02-clients.png" width="450"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/03-commitments.png" width="450"></td>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/04-interactions.png" width="450"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/05-health-score.png" width="450"></td>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/06-alerts.png" width="450"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/07-activity-logs.png" width="450"></td>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/08-reports.png" width="450"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/09-report-heath-trend.png" width="450"></td>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/10-report-commitment-performance.png" width="450"></td>
+</tr>
+<tr><td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/11-report-interaction-analysis.png" width="450"></td>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/12-report-client-risk.png" width="450"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/13-users.png" width="450"></td>
+<td><img src="https://raw.githubusercontent.com/ashokdubariya/laravel-ctrrm/main/screenshots/14-your-profile.png" width="450"></td>
+</tr>
+</table>
+
+---
+
 ## 🛠️ Technical Stack
 
 - **Backend:** PHP 8.1+, Laravel 11+
